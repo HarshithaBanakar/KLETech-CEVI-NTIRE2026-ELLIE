@@ -1,4 +1,4 @@
-# NTIRE 2026 Efficient Low-Light Image Enhancement Submission
+# KLETech-CEVI-NTIRE2026-ELLIE
 
 ## Overview
 
